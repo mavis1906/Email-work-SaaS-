@@ -47,7 +47,7 @@ export default function Home() {
   }
 
   return (
-    <div style={{ padding: 40 }}>
+    <div style={{padding: "40px"}}>
       <h1>ProjectReach</h1>
 
       <h2>Add Lead</h2>
