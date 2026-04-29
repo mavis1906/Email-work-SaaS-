@@ -1,0 +1,11 @@
+{
+  "name": "projectreach",
+  "private": true,
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "resend": "^3.0.0",
+    "@supabase/supabase-js": "^2.0.0"
+  }
+}
